@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact and pre-orders | North Star Bakery</title>
+</head>
+<body>
+  <header>
+    <p>North Star Bakery</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact and pre-orders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact and pre-orders</h1>
+    <h2>Send us a request</h2>
+    <p>Tell us what you need. Pickup dates are subject to confirmation.</p>
+    <p>This sample form does not send requests to a bakery yet.</p>
+    <form action="contact.html" method="post">
+      <fieldset>
+        <legend>Your contact details</legend>
+        <p><label for="name">Name (required)</label><br>
+          <input id="name" name="name" type="text" required></p>
+        <p><label for="email">Email (required)</label><br>
+          <input id="email" name="email" type="email" required></p>
+      </fieldset>
+      <fieldset>
+        <legend>Request details</legend>
+        <p><label for="request">Request type (required)</label><br>
+          <select id="request" name="request" required>
+            <option value="">Choose a request type</option>
+            <option value="preorder">Pre-order</option>
+            <option value="question">General question</option>
+          </select></p>
+        <p><label for="pickup">Preferred pickup date (for pre-orders)</label><br>
+          <input id="pickup" name="pickup" type="date"></p>
+        <p><label for="details">Item details or question (required)</label><br>
+          <textarea id="details" name="details" rows="4" cols="30"
+                    required></textarea></p>
+        <p><label for="allergies">Allergy notes (optional)</label><br>
+          <textarea id="allergies" name="allergies" rows="3"
+                    cols="30"></textarea></p>
+      </fieldset>
+      <p><button type="submit">Submit request</button></p>
+    </form>
+    <h2>Location and hours</h2>
+    <p>24 Main Street, North Star (sample location).</p>
+    <p>Tuesday-Sunday: 7 AM-3 PM. Closed Monday.</p>
+  </main>
+  <footer>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>
