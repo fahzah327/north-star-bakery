@@ -52,3 +52,8 @@ footer { text-align: center; }
   fieldset { flex: 1 1 280px; }
   form > p { flex-basis: 100%; margin: 0; }
 }
+/* Touchstone 4: accessible interaction feedback */
+button[aria-pressed="true"] { background: var(--beige); color: var(--brown); }
+.field-error { display: block; font-weight: bold; margin-top: .3rem; }
+[aria-invalid="true"] { border: 3px solid var(--terracotta); }
+#form-status, #favorite-status { font-weight: bold; }

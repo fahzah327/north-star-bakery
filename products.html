@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -30,16 +31,26 @@
            alt="Round rustic loaf dusted with flour on a cloth" width="300">
       <figcaption>Our Signature Loaf: a rustic, crusty bread.</figcaption>
     </figure>
+    <button type="button" data-favorite="loaf" aria-pressed="false">Save Signature Loaf</button>
     </section>
     <section>
 <h2>Pastries</h2>
     <p>Cookies, croissants and seasonal treats: $2-$6 each.</p>
+    <button type="button" data-favorite="pastries" aria-pressed="false">Save Assorted pastries</button>
     </section>
     <section>
 <h2>Cakes</h2>
     <p>Celebration cakes for birthdays and gatherings: $25-$65.</p>
+    <button type="button" data-favorite="cake" aria-pressed="false">Save Celebration cake</button>
     <p>Prices are estimates. Ask about availability and allergies.</p>
     <p><a href="contact.html">Inquire about a bakery order</a></p>
+    </section>
+    <section id="favorites">
+      <h2>My favorites</h2>
+      <p id="favorite-status" role="status"></p>
+      <ul id="favorite-list"></ul>
+      <button type="button" id="clear-favorites">Clear favorites</button>
+      <p><a href="contact.html">Request a pre-order</a></p>
     </section>
   </main>
   <footer>
